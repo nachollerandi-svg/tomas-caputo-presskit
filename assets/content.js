@@ -9,7 +9,7 @@ const DATA={
  releases:[
   {t:'Omg',l:L('Enero 2026','January 2026'),img:'cover-omg',u:'https://open.spotify.com/track/4YkorBwqu43epgXm27j4FI'},
   {t:'Groovy Patient',l:'La Blue Label · '+L('Noviembre 2026','November 2026'),img:'cover-groovy',u:'https://open.spotify.com/album/1RzM3kzRQm3BCHq0z6rWCY'},
-  {t:'Melo',l:'Globo Records · '+L('Junio 2026','June 2026'),img:'cover-melo',u:'https://open.spotify.com/track/4Gm6XuHwoZVsCSUiujdP3Z'},
+  {t:'Melo',l:'Globo Récords · '+L('Junio 2026','June 2026'),img:'cover-melo',u:'https://open.spotify.com/track/4Gm6XuHwoZVsCSUiujdP3Z'},
   {t:'Bass All Around',img:'cover-houselove',tag:L('Próximamente','Coming soon'),l:L('con Nacho Llerandi · House Love Records · Mayo 2027','with Nacho Llerandi · House Love Records · May 2027')}],
  support:[['Luciano','Groovy Patient'],['Jamie Jones','House Gardener'],['The Martinez Brothers','Your Hips Sway'],['Marco Carola',''],['Paco Osuna',''],['Hot Since 82','Technologic (Edit)']],
  /* d en formato AAAA-MM-DD: si todavía no pasó, aparece marcada como próxima */
